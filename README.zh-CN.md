@@ -263,3 +263,7 @@ flowchart LR
 
 这是针对 DGX Spark / SM121 / 双机 RoCE / TP=2 的工程记录，不是 vLLM 或 FlashInfer
 上游支持声明。报告中的跨 runtime 数字是系统级对照，不是单 kernel 因果 A/B 测试。
+
+## 许可证
+
+本仓库自有脚本、配置和文档采用 [MITNC-1.0](LICENSE)。构建所用的上游代码、依赖和镜像，以及模型权重，仍适用各自的许可。

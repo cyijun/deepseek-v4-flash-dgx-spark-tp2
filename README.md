@@ -296,3 +296,7 @@ This is an engineering record for DGX Spark, SM121, two-node RoCE, and TP=2;
 it is not an upstream support statement from vLLM or FlashInfer. Cross-runtime
 numbers in the report are system-level comparisons, not single-kernel causal
 A/B tests.
+
+## License
+
+The original scripts, configurations, and documentation in this repository are licensed under [MITNC-1.0](LICENSE). External dependencies, upstream code and images used by the build, and model weights remain under their respective terms.
